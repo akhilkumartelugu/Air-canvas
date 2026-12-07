@@ -57,7 +57,7 @@ pip install opencv-python mediapipe numpy pyautogui
 ## Usage
  
 ```bash
-python air_canvas.py
+python airCanvas.py
 ```
  
 Optional arguments:
